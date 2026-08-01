@@ -36,6 +36,7 @@ ROUTE_WRITE_BLOB = "fs://host/file/command/write_blob"
 ROUTE_DUPLICATES = "fs://host/duplicates/query/find"
 ROUTE_MOVE = "fs://host/file/command/move_to_dir"
 ROUTE_MOVE_FILE = "fs://host/file/command/move"
+ROUTE_DOCTOR = "fs://host/doctor/query/report"
 ALL_ROUTES = {
     ROUTE_LIST,
     ROUTE_READ,
@@ -47,6 +48,7 @@ ALL_ROUTES = {
     ROUTE_DUPLICATES,
     ROUTE_MOVE,
     ROUTE_MOVE_FILE,
+    ROUTE_DOCTOR,
 }
 
 

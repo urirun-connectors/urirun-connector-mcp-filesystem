@@ -62,6 +62,7 @@
   "routes": [
     "fs://host/dir/command/prune_empty",
     "fs://host/dir/query/list",
+    "fs://host/doctor/query/report",
     "fs://host/duplicates/query/find",
     "fs://host/file/command/move",
     "fs://host/file/command/move_to_dir",
