@@ -1,0 +1,13 @@
+# wellmanifest.registry/toon@1 projection=MCP_FILESYSTEM_ROUTES_V1 schema=wellmanifest.registry/connectors/v1
+entries[11]{id,uri,source_kind,effects}:
+  fs://host/dir/command/prune_empty,fs://host/dir/command/prune_empty,connector,write
+  fs://host/dir/query/list,fs://host/dir/query/list,connector,read
+  fs://host/doctor/query/report,fs://host/doctor/query/report,connector,read
+  fs://host/duplicates/query/find,fs://host/duplicates/query/find,connector,read
+  fs://host/file/command/move,fs://host/file/command/move,connector,write
+  fs://host/file/command/move_to_dir,fs://host/file/command/move_to_dir,connector,write
+  fs://host/file/command/write_blob,fs://host/file/command/write_blob,connector,write
+  fs://host/file/command/write_text,fs://host/file/command/write_text,connector,write
+  fs://host/file/query/blob,fs://host/file/query/blob,connector,read
+  fs://host/file/query/read,fs://host/file/query/read,connector,read
+  fs://host/path/query/stat,fs://host/path/query/stat,connector,read
