@@ -1,0 +1,23 @@
+{
+  "artifactSha256": "sha256:502668630cbab6779e30818d0b2d6f7bd4402be3d6e14005f7fdf031e29c9110",
+  "entryCount": 11,
+  "extraArtifacts": [
+    {
+      "artifactSha256": "sha256:2e95cd595b0cda4f784159cefb53ecde9240fc59f628154c4d7fb56bb898f67b",
+      "format": "toon@1",
+      "path": "urirun_connector_mcp_filesystem/generated/mcp-filesystem-routes.toon"
+    }
+  ],
+  "generator": {
+    "name": "wellmanifest-registry",
+    "version": "0.1.0"
+  },
+  "projectionId": "MCP_FILESYSTEM_ROUTES_V1",
+  "schema": "wellmanifest.registry/sidecar/v1",
+  "semanticSha256": "sha256:b436db4e02cf9e50a29a403d5603d94c79bb1f80b25e12dde7c571a14e119f6b",
+  "source": "urirun_connector_mcp_filesystem/connector.registry.policy",
+  "specSha256": "sha256:36bf86ee6a512490ae6736460661b2aa466a9e4254086ef145464d1f59a2cab2",
+  "target": "urirun_connector_mcp_filesystem/generated/mcp-filesystem-routes.projection.json",
+  "targetFormat": "repo-json@1",
+  "targetSchema": "wellmanifest.registry/connectors/v1"
+}

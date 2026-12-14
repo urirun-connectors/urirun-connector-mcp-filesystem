@@ -1,0 +1,146 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:9c35b6aa5586e4ab9b1306e95026ee7001839e8c8e388e37ae430133f0ff256f",
+      "effects": [
+        "write"
+      ],
+      "id": "fs://host/dir/command/prune_empty",
+      "scheme": "fs",
+      "source_id": "MCP_FILESYSTEM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_mcp_filesystem/connector.manifest.json",
+      "uri": "fs://host/dir/command/prune_empty"
+    },
+    {
+      "content_sha256": "sha256:9c35b6aa5586e4ab9b1306e95026ee7001839e8c8e388e37ae430133f0ff256f",
+      "effects": [
+        "read"
+      ],
+      "id": "fs://host/dir/query/list",
+      "scheme": "fs",
+      "source_id": "MCP_FILESYSTEM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_mcp_filesystem/connector.manifest.json",
+      "uri": "fs://host/dir/query/list"
+    },
+    {
+      "content_sha256": "sha256:9c35b6aa5586e4ab9b1306e95026ee7001839e8c8e388e37ae430133f0ff256f",
+      "effects": [
+        "read"
+      ],
+      "id": "fs://host/doctor/query/report",
+      "scheme": "fs",
+      "source_id": "MCP_FILESYSTEM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_mcp_filesystem/connector.manifest.json",
+      "uri": "fs://host/doctor/query/report"
+    },
+    {
+      "content_sha256": "sha256:9c35b6aa5586e4ab9b1306e95026ee7001839e8c8e388e37ae430133f0ff256f",
+      "effects": [
+        "read"
+      ],
+      "id": "fs://host/duplicates/query/find",
+      "scheme": "fs",
+      "source_id": "MCP_FILESYSTEM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_mcp_filesystem/connector.manifest.json",
+      "uri": "fs://host/duplicates/query/find"
+    },
+    {
+      "content_sha256": "sha256:9c35b6aa5586e4ab9b1306e95026ee7001839e8c8e388e37ae430133f0ff256f",
+      "effects": [
+        "write"
+      ],
+      "id": "fs://host/file/command/move",
+      "scheme": "fs",
+      "source_id": "MCP_FILESYSTEM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_mcp_filesystem/connector.manifest.json",
+      "uri": "fs://host/file/command/move"
+    },
+    {
+      "content_sha256": "sha256:9c35b6aa5586e4ab9b1306e95026ee7001839e8c8e388e37ae430133f0ff256f",
+      "effects": [
+        "write"
+      ],
+      "id": "fs://host/file/command/move_to_dir",
+      "scheme": "fs",
+      "source_id": "MCP_FILESYSTEM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_mcp_filesystem/connector.manifest.json",
+      "uri": "fs://host/file/command/move_to_dir"
+    },
+    {
+      "content_sha256": "sha256:9c35b6aa5586e4ab9b1306e95026ee7001839e8c8e388e37ae430133f0ff256f",
+      "effects": [
+        "write"
+      ],
+      "id": "fs://host/file/command/write_blob",
+      "scheme": "fs",
+      "source_id": "MCP_FILESYSTEM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_mcp_filesystem/connector.manifest.json",
+      "uri": "fs://host/file/command/write_blob"
+    },
+    {
+      "content_sha256": "sha256:9c35b6aa5586e4ab9b1306e95026ee7001839e8c8e388e37ae430133f0ff256f",
+      "effects": [
+        "write"
+      ],
+      "id": "fs://host/file/command/write_text",
+      "scheme": "fs",
+      "source_id": "MCP_FILESYSTEM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_mcp_filesystem/connector.manifest.json",
+      "uri": "fs://host/file/command/write_text"
+    },
+    {
+      "content_sha256": "sha256:9c35b6aa5586e4ab9b1306e95026ee7001839e8c8e388e37ae430133f0ff256f",
+      "effects": [
+        "read"
+      ],
+      "id": "fs://host/file/query/blob",
+      "scheme": "fs",
+      "source_id": "MCP_FILESYSTEM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_mcp_filesystem/connector.manifest.json",
+      "uri": "fs://host/file/query/blob"
+    },
+    {
+      "content_sha256": "sha256:9c35b6aa5586e4ab9b1306e95026ee7001839e8c8e388e37ae430133f0ff256f",
+      "effects": [
+        "read"
+      ],
+      "id": "fs://host/file/query/read",
+      "scheme": "fs",
+      "source_id": "MCP_FILESYSTEM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_mcp_filesystem/connector.manifest.json",
+      "uri": "fs://host/file/query/read"
+    },
+    {
+      "content_sha256": "sha256:9c35b6aa5586e4ab9b1306e95026ee7001839e8c8e388e37ae430133f0ff256f",
+      "effects": [
+        "read"
+      ],
+      "id": "fs://host/path/query/stat",
+      "scheme": "fs",
+      "source_id": "MCP_FILESYSTEM_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_mcp_filesystem/connector.manifest.json",
+      "uri": "fs://host/path/query/stat"
+    }
+  ],
+  "entry_count": 11,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "MCP_FILESYSTEM_ROUTES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "urirun_connector_mcp_filesystem/connector.registry.policy",
+  "spec_sha256": "sha256:36bf86ee6a512490ae6736460661b2aa466a9e4254086ef145464d1f59a2cab2",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}
